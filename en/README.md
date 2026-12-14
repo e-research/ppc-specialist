@@ -2,6 +2,8 @@
 
 [Language selection](../README.md) · [English index](README.md) · [Русская версия](../ru/README.md) · [Abbreviations](glossary/00-abbreviations.md)
 
+**Learning from zero?** Use the separate [P0 → PX lessons](../lessons/en/README.md). Each level includes its own explanations, examples, practice, and answers. This category library stays available for reference. The priorities below are not the new course stage numbers.
+
 <details>
 <summary>Chapter contents</summary>
 

@@ -1,6 +1,8 @@
 # PPC Specialist learning library / Учебная библиотека PPC Specialist
 
-**Choose a language / Выберите язык:** [English](en/README.md) · [Русский](ru/README.md)
+**Lessons P0 → PX / Уроки P0 → PX:** [English](lessons/en/README.md) · [Русский](lessons/ru/README.md)
+
+**Category library / Библиотека по категориям:** [English](en/README.md) · [Русский](ru/README.md)
 
 Learn paid search, app acquisition, analytics, and iGaming economics through a structured trainee learning path. English and Russian chapters share the same file structure. Use the language switch at the top of a chapter to open its counterpart.
 
@@ -10,6 +12,7 @@ Learn paid search, app acquisition, analytics, and iGaming economics through a s
 
 | Route / Маршрут | English | Русский |
 | --- | --- | --- |
+| Learn step by step / Учиться по уровням | [Lessons P0 → PX](lessons/en/README.md) → [Start P0](lessons/en/p0-start-here.md) | [Уроки P0 → PX](lessons/ru/README.md) → [Начать P0](lessons/ru/p0-start-here.md) |
 | New to the role / Новичку в профессии | [Role map](en/01-role-and-skill-map.md) → [Learning plan](en/02-learning-plan.md) | [Карта навыков](ru/01-role-and-skill-map.md) → [План обучения](ru/02-learning-plan.md) |
 | Learn the vocabulary / Изучить терминологию | [Abbreviations](en/glossary/00-abbreviations.md) → [Search glossary](en/glossary/01-search-and-platforms.md) | [Сокращения](ru/glossary/00-abbreviations.md) → [Глоссарий поиска](ru/glossary/01-search-and-platforms.md) |
 | Practise / Проверить знания | [Exercises](en/practice/01-exercises.md) → [Answers](en/practice/02-answer-key.md) | [Задания](ru/practice/01-exercises.md) → [Ответы](ru/practice/02-answer-key.md) |
@@ -60,6 +63,10 @@ All numerical practice scenarios are educational examples, not real company data
 
 ```text
 README.md                    Language selection / Выбор языка
+lessons/                     Separate level-based course / Уроки по уровням
+  README.md                  Course language selection / Выбор языка курса
+  en/                        P0–P7 and PX in English
+  ru/                        P0–P7 и PX на русском
 en/                          English learning pack
 ru/                          Русская версия
   glossary/                  Terminology / Терминология
